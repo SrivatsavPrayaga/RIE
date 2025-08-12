@@ -1,0 +1,49 @@
+.contact {
+  background: #f8f9fa;
+  padding: 2rem 1rem;
+  border-radius: 12px;
+  max-width: 500px;
+  margin: 2rem auto;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+
+  h2 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 1.5rem;
+    letter-spacing: 1px;
+  }
+
+  .contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+
+    p {
+      display: flex;
+      align-items: center;
+      font-size: 1.1rem;
+      background: #fff;
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+
+      span {
+        margin-right: 12px;
+        display: flex;
+        align-items: center;
+      }
+
+      a {
+        color: #1a73e8;
+        text-decoration: none;
+        font-weight: 500;
+        transition: color 0.2s;
+
+        &:hover {
+          color: #0b5caa;
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}

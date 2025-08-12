@@ -1,0 +1,72 @@
+.gallery {
+  padding: 40px;
+  text-align: center;
+
+  .glow-title {
+    font-size: 2rem;
+    color: #1a73e8;
+    text-shadow: 0 0 8px rgba(26,115,232,0.6);
+    margin-bottom: 20px;
+  }
+
+  .carousel {
+    position: relative;
+    display: inline-block;
+
+    .main-image {
+      width: 500px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+      cursor: pointer;
+
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+
+    .nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0,0,0,0.5);
+      color: white;
+      border: none;
+      padding: 10px;
+      font-size: 1.5rem;
+      cursor: pointer;
+      border-radius: 50%;
+
+      &.prev { left: -50px; }
+      &.next { right: -50px; }
+
+      &:hover {
+        background: rgba(26,115,232,0.7);
+      }
+    }
+  }
+
+  .thumbnails {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border-radius: 6px;
+      opacity: 0.7;
+      cursor: pointer;
+      transition: 0.3s;
+
+      &.active, &:hover {
+        opacity: 1;
+        box-shadow: 0 0 5px #1a73e8;
+      }
+    }
+  }
+}

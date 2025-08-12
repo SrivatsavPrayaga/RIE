@@ -29,7 +29,9 @@
               {
                 "glob": "**/*",
                 "input": "public"
-              }
+              },
+               "src/assets"
+             
             ],
             "styles": [
               "src/styles.scss"
@@ -103,5 +105,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "9b87a6b7-06de-4892-a75f-506119da55af"
   }
 }

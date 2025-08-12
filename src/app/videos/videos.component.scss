@@ -1,0 +1,15 @@
+.video-gallery {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: black;
+}
+button {
+  font-size: 2rem;
+  padding: 0.5rem 1rem;
+}
+.video-title {
+  text-align: center;
+  margin-top: 0.5rem;
+  font-weight: bold;
+}

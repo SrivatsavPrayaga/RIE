@@ -1,0 +1,24 @@
+<section class="gallery">
+  <h2 class="glow-title">Project Gallery</h2>
+
+  <div class="carousel">
+    <button class="nav prev" (click)="prevImage()">&#10094;</button>
+    <img 
+      [src]="images[currentIndex]" 
+      alt="gallery" 
+      class="main-image" 
+      loading="eager" />
+    <button class="nav next" (click)="nextImage()">&#10095;</button>
+  </div>
+
+  <div class="thumbnails">
+    @for (img of images; track $index) {
+      <img
+        [src]="img"
+        [class.active]="$index === currentIndex"
+        (click)="goToImage($index)"
+        alt="thumb"
+        loading="lazy" />
+    }
+  </div>
+</section>
